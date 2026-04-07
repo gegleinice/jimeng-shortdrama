@@ -1,0 +1,36 @@
+  skip existing tangseng_front
+  skip existing tangseng_three_quarter
+  skip existing tangseng_side
+  skip existing tangseng_full_body
+  skip existing wukong_side
+  skip existing bajie_front
+  skip existing bajie_three_quarter
+  skip existing lingji_front
+  skip existing gaolaozhuang_gate
+
+=== Phase 1: parallel submit 10 tasks (workers=4) ===
+  [wukong_three_quarter] submitted -> eea59dae0baf9cd6
+  [wukong_front] submitted -> a80c076497e07868
+  [bajie_side] submitted -> f1086b8616cf3d50
+  [wukong_full_body] submitted -> cc6589f66cc28a2c
+  [bajie_full_body] submitted -> 0725bfe26080ec43
+  [lingji_three_quarter] submitted -> ae3933051dea6df9
+  [lingji_full_body] submitted -> fb9de7492afe9e12
+  [gaolaozhuang_wide] submitted -> 65200d3cdb3d7a84
+  [lingji_side] submitted -> 978e73d86e581c86
+  [gaolaozhuang_angle_east] submitted -> f1e0e20aa39376d9
+
+=== Phase 2: parallel poll 10 tasks (workers=6) ===
+  [wukong_full_body] saved (3557294 bytes)
+  [lingji_three_quarter] saved (4035438 bytes)
+  [bajie_side] saved (4032519 bytes)
+  [lingji_full_body] saved (4133230 bytes)
+  [wukong_front] saved (4425989 bytes)
+  [bajie_full_body] saved (3668485 bytes)
+  [wukong_three_quarter] saved (4315944 bytes)
+  [gaolaozhuang_wide] saved (4928710 bytes)
+  [lingji_side] saved (4286158 bytes)
+  [gaolaozhuang_angle_east] saved (4230227 bytes)
+
+==================================================
+Total: 19 | Existed: 9 | Generated: 10 | Failed: 0

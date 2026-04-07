@@ -1,0 +1,26 @@
+# 大文件 / 二进制产物
+exports/scenes/*.mp4
+exports/final/*.mp4
+exports/subs/
+exports/thumbnails/
+exports/*.pid
+exports/*.log
+exports/*_log.txt
+
+# 音频产物
+audio/tts/
+audio/*.mp3
+audio/*.m4a
+
+# 参考图（太大）
+refs/**/*.png
+
+# 开场片段
+opening-*.mp4
+*.mp4
+
+# 运行时状态
+exports/scenes/.render_state.json
+__pycache__/
+*.pyc
+.DS_Store
